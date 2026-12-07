@@ -270,6 +270,7 @@ PHISHING KITS](https://link.springer.com/content/pdf/10.1007/978-3-642-24212-0_1
 ### Phishing quiz
 * [Google Phishing Quiz](https://phishingquiz.withgoogle.com/)
 * [OpenDNS Phishing Quiz](https://www.opendns.com/phishing-quiz/)
+* [Keepnet Free Phishing Test](https://keepnetlabs.com/free-phishing-test)
 ### Report sites
 * [PhishTank](https://PhishTank.com)
 * [PhishBank](https://phishbank.org/)
