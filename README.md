@@ -218,6 +218,7 @@ And Why You Want to Have It Set Up (Updated)](https://blog.woodpecker.co/cold-em
 * [How to Recognize Phishing Emails](https://resources.infosecinstitute.com/recognize-phishing-emails/)
 * [What can be learned from a phishing domain](https://medium.com/@fdikbiyik/what-can-be-learnt-from-a-phishing-domain-44397c26a7d0)
 * [Dealing with cybersquatting, typosquatting and phishing](https://avleonov.com/2017/08/06/dealing-with-cybersquatting-typosquatting-and-phishing/)
+*  [Impostro](https://impostro.com/lookalike-domain-checker) - Free checker for lookalike domains impersonating a brand: typo, homograph and combosquat variants, which ones resolve.
 
 ## [↑](#table-of-contents) Phishing-related scientific research
 * [Every ROSE has its thorn 
