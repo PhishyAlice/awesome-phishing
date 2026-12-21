@@ -44,6 +44,8 @@ And Why You Want to Have It Set Up (Updated)](https://blog.woodpecker.co/cold-em
 * [The "iprev" Authentication Method](https://tools.ietf.org/html/rfc5451#section-3)
 * [How To Set Up Your Author Domain Signing Practices (HISTORIC)](https://www.unlocktheinbox.com/resources/adsp/)
 
+* [Xcelcor Email Security Checker](https://xcelcor.com/tools/email-security-checker)
+
 ### Filtering techniques
 
 * [Spamtrap 101: What they Are, Why You Hit Them, & What to Do About It](https://www.freshaddress.com/blog/spamtrap-101/)
