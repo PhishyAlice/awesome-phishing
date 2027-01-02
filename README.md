@@ -269,6 +269,7 @@ PHISHING KITS](https://link.springer.com/content/pdf/10.1007/978-3-642-24212-0_1
 * [A DIY Guide for those without the patience to wait for whistleblowers](https://pastebin.com/BMb543G9)
 ### Phishing quiz
 * [Google Phishing Quiz](https://phishingquiz.withgoogle.com/)
+* [Inbox Challenge by Phish Analyzer](https://mrnoisyboy.github.io/phish-analyzer/#en)
 * [OpenDNS Phishing Quiz](https://www.opendns.com/phishing-quiz/)
 ### Report sites
 * [PhishTank](https://PhishTank.com)
